@@ -34,7 +34,18 @@ h1{
 .subtitulo{
     color:#555;
     margin-top:10px;
-    font-size:1.2em;
+}
+
+.contador{
+    background:white;
+    width:fit-content;
+    margin:20px auto;
+    padding:20px 30px;
+    border-radius:20px;
+    box-shadow:0 0 15px rgba(0,0,0,0.1);
+    color:#d63384;
+    font-size:28px;
+    font-weight:bold;
 }
 
 .mensagem{
@@ -61,7 +72,6 @@ h1{
     height:300px;
     object-fit:cover;
     border-radius:20px;
-    cursor:pointer;
     border:6px solid white;
     box-shadow:0 5px 15px rgba(0,0,0,0.2);
     transition:0.4s;
@@ -69,13 +79,6 @@ h1{
 
 .foto:hover{
     transform:scale(1.05);
-}
-
-.instrucao{
-    color:#d63384;
-    font-size:20px;
-    font-weight:bold;
-    margin-top:20px;
 }
 
 footer{
@@ -87,8 +90,8 @@ footer{
 .coracao{
     position:fixed;
     color:red;
-    animation:subir 8s linear infinite;
     pointer-events:none;
+    animation:subir 8s linear infinite;
 }
 
 @keyframes subir{
@@ -96,6 +99,7 @@ footer{
         transform:translateY(100vh);
         opacity:1;
     }
+
     to{
         transform:translateY(-100px);
         opacity:0;
@@ -108,76 +112,97 @@ footer{
 <body>
 
 <header>
-    <h1>❤️ Para o Amor da Minha Vida ❤️</h1>
 
-    <p class="subtitulo">
-        Um pequeno presente feito com todo meu amor.
-    </p>
+<h1>❤️ Para o Amor da Minha Vida ❤️</h1>
+
+<p class="subtitulo">
+Um pedacinho do meu coração feito especialmente para você.
+</p>
+
 </header>
+
+<div id="contador" class="contador"></div>
 
 <div class="mensagem">
 
-    <p>
-        Meu amor,
-    </p>
+<p>
+Meu amor,
+</p>
 
-    <br>
+<br>
 
-    <p>
-        Desde que você entrou na minha vida, tudo ficou mais bonito.
-        Seu sorriso ilumina meus dias, sua presença me traz paz
-        e cada momento ao seu lado se torna uma lembrança especial.
-    </p>
+<p>
+Desde o dia em que você entrou na minha vida, tudo ficou mais bonito.
+Cada sorriso seu ilumina meus dias, cada abraço me traz paz e cada momento ao seu lado se transforma em uma lembrança inesquecível.
+</p>
 
-    <br>
+<br>
 
-    <p>
-        Este site é apenas uma pequena forma de mostrar o quanto
-        você é importante para mim.
-    </p>
+<p>
+Obrigado por estar comigo, por compartilhar seus sonhos, suas risadas e seu amor.
+Você é a melhor parte dos meus dias.
+</p>
 
-    <br>
+<br>
 
-    <p>
-        Eu te amo hoje, amanhã e todos os dias da minha vida. ❤️
-    </p>
+<p>
+Que possamos continuar construindo nossa história por muitos e muitos anos.
+</p>
 
-</div>
+<br>
 
-<div class="instrucao">
-🎵 Clique em cada foto para ouvir uma música especial 🎵
+<p>
+Eu te amo infinitamente. ❤️
+</p>
+
 </div>
 
 <div class="galeria">
 
-<img src="foto1.jpg.jpeg"
-class="foto"
-alt="Nossa Foto 1"
-onclick="window.open('https://www.youtube.com/results?search_query=Maria+Matuê')">
+<img src="foto1.jpg.jpeg" class="foto" alt="Nossa Foto 1">
 
-<img src="foto2.jpg.jpeg"
-class="foto"
-alt="Nossa Foto 2"
-onclick="window.open('https://www.youtube.com/results?search_query=Farol+das+Estrelas+Soweto')">
+<img src="foto2.jpg.jpeg" class="foto" alt="Nossa Foto 2">
 
-<img src="foto3.jpg.jpeg"
-class="foto"
-alt="Nossa Foto 3"
-onclick="window.open('https://www.youtube.com/results?search_query=Será+Que+É+Amor+Arlindo+Cruz')">
+<img src="foto3.jpg.jpeg" class="foto" alt="Nossa Foto 3">
 
 </div>
 
 <footer>
 
-<h2>❤️ Guilherme & Eloysa ❤️</h2>
+<h2>❤️ Guilherme & Meu Amor ❤️</h2>
+
+<br>
 
 <p>
-Feito com amor especialmente para o MEU AMOR❤️ .
+25/08/2024 — Para Sempre ❤️
 </p>
 
 </footer>
 
 <script>
+
+/* CONTADOR */
+
+const dataNamoro = new Date("2024-08-25");
+
+function atualizarContador(){
+
+    const hoje = new Date();
+
+    const diferenca = hoje - dataNamoro;
+
+    const dias = Math.floor(
+        diferenca / (1000 * 60 * 60 * 24)
+    );
+
+    document.getElementById("contador").innerHTML =
+    `❤️ Estamos juntos há ${dias} dias ❤️`;
+
+}
+
+atualizarContador();
+
+/* CORAÇÕES */
 
 function criarCoracao(){
 
@@ -187,9 +212,11 @@ function criarCoracao(){
 
     coracao.classList.add("coracao");
 
-    coracao.style.left = Math.random() * 100 + "vw";
+    coracao.style.left =
+    Math.random() * 100 + "vw";
 
-    coracao.style.fontSize = (Math.random() * 20 + 20) + "px";
+    coracao.style.fontSize =
+    (Math.random() * 20 + 20) + "px";
 
     document.body.appendChild(coracao);
 
