@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Para o Amor da Minha Vida ❤️</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg,#ffb6c1,#ffe6f0);
+    text-align:center;
+    min-height:100vh;
+    overflow-x:hidden;
+}
+
+header{
+    padding:40px 20px;
+}
+
+h1{
+    color:#d63384;
+    font-size:3em;
+}
+
+.subtitulo{
+    color:#555;
+    margin-top:10px;
+    font-size:1.2em;
+}
+
+.mensagem{
+    max-width:800px;
+    margin:30px auto;
+    padding:25px;
+    background:white;
+    border-radius:20px;
+    box-shadow:0 0 15px rgba(0,0,0,0.1);
+    line-height:1.8;
+    font-size:18px;
+}
+
+.galeria{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:25px;
+    padding:30px;
+}
+
+.foto{
+    width:300px;
+    height:300px;
+    object-fit:cover;
+    border-radius:20px;
+    cursor:pointer;
+    border:6px solid white;
+    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+    transition:0.4s;
+}
+
+.foto:hover{
+    transform:scale(1.05);
+}
+
+.instrucao{
+    color:#d63384;
+    font-size:20px;
+    font-weight:bold;
+    margin-top:20px;
+}
+
+footer{
+    margin-top:40px;
+    padding:30px;
+    color:#666;
+}
+
+.coracao{
+    position:fixed;
+    color:red;
+    animation:subir 8s linear infinite;
+    pointer-events:none;
+}
+
+@keyframes subir{
+    from{
+        transform:translateY(100vh);
+        opacity:1;
+    }
+    to{
+        transform:translateY(-100px);
+        opacity:0;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>❤️ Para o Amor da Minha Vida ❤️</h1>
+
+    <p class="subtitulo">
+        Um pequeno presente feito com todo meu amor.
+    </p>
+</header>
+
+<div class="mensagem">
+
+    <p>
+        Meu amor,
+    </p>
+
+    <br>
+
+    <p>
+        Desde que você entrou na minha vida, tudo ficou mais bonito.
+        Seu sorriso ilumina meus dias, sua presença me traz paz
+        e cada momento ao seu lado se torna uma lembrança especial.
+    </p>
+
+    <br>
+
+    <p>
+        Este site é apenas uma pequena forma de mostrar o quanto
+        você é importante para mim.
+    </p>
+
+    <br>
+
+    <p>
+        Eu te amo hoje, amanhã e todos os dias da minha vida. ❤️
+    </p>
+
+</div>
+
+<div class="instrucao">
+🎵 Clique em cada foto para ouvir uma música especial 🎵
+</div>
+
+<div class="galeria">
+
+<img src="foto1.jpg.jpeg"
+class="foto"
+alt="Nossa Foto 1"
+onclick="window.open('https://www.youtube.com/results?search_query=Maria+Matuê')">
+
+<img src="foto2.jpg.jpeg"
+class="foto"
+alt="Nossa Foto 2"
+onclick="window.open('https://www.youtube.com/results?search_query=Farol+das+Estrelas+Soweto')">
+
+<img src="foto3.jpg.jpeg"
+class="foto"
+alt="Nossa Foto 3"
+onclick="window.open('https://www.youtube.com/results?search_query=Será+Que+É+Amor+Arlindo+Cruz')">
+
+</div>
+
+<footer>
+
+<h2>❤️ Guilherme & Eloysa ❤️</h2>
+
+<p>
+Feito com amor especialmente para o MEU AMOR❤️ .
+</p>
+
+</footer>
+
+<script>
+
+function criarCoracao(){
+
+    const coracao = document.createElement("div");
+
+    coracao.innerHTML = "❤️";
+
+    coracao.classList.add("coracao");
+
+    coracao.style.left = Math.random() * 100 + "vw";
+
+    coracao.style.fontSize = (Math.random() * 20 + 20) + "px";
+
+    document.body.appendChild(coracao);
+
+    setTimeout(()=>{
+        coracao.remove();
+    },8000);
+
+}
+
+setInterval(criarCoracao,500);
+
+</script>
+
+</body>
+</html>
